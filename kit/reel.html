@@ -1,0 +1,51 @@
+<html><head><link rel=stylesheet href=base.css><style>
+.c{width:1080px;height:1920px} .sc{position:absolute;inset:0;opacity:0}
+.phone{position:absolute;left:540px;top:1060px;width:600px;height:1200px;margin:-600px 0 0 -300px;border-radius:70px;background:#0B0B22;padding:16px;box-shadow:0 26px 0 #0C0070,0 0 0 7px #fff}
+.phone img{width:568px;height:1168px;border-radius:56px;display:block;object-fit:cover}
+.top{position:absolute;left:0;right:0;top:150px;text-align:center}
+</style></head><body><div class=c id=root>
+<div class="l glow"></div><div class="l dots" id=dots></div>
+<svg id=ring style="position:absolute;left:540px;top:960px;width:1500px;height:1500px;margin:-750px 0 0 -750px;opacity:.2" viewBox="0 0 200 200" fill=none><circle cx=100 cy=100 r=90 stroke="#fff" stroke-width=.7 stroke-dasharray="3 6"/><circle cx=100 cy=100 r=70 stroke="#00C8FF" stroke-width=.5 /></svg>
+<div class="l grain"></div>
+<div class=sc id=s1><div style="position:absolute;left:0;right:0;top:560px;text-align:center">
+<span class=pill id=s1p style="background:#FFD60A;font-weight:800;font-size:40px;padding:18px 40px">RETO DE MEMORIA</span>
+<div id=s1a class=U style="font-size:120px;line-height:1.05;margin-top:50px;letter-spacing:-.02em">¿Tenés buena<br><span class=grad>memoria?</span></div>
+<div id=s1b style="font-weight:800;font-size:52px;margin-top:50px;color:#E4E1FF">Mirá la foto 5 segundos</div></div></div>
+<div class=sc id=s2><div class=top><div class=U style="font-size:62px">Memorizá los <span class=grad>6 objetos</span></div></div>
+<div class=phone id=ph2><img id=g2 src="rec/0000.jpg"></div>
+<div id=cd class=U style="position:absolute;right:60px;top:330px;width:150px;height:150px;border-radius:999px;background:#FFD60A;color:#1800AD;font-size:100px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 0 #0C0070">5</div></div>
+<div class=sc id=s3><div style="position:absolute;left:0;right:0;top:640px;text-align:center">
+<div id=s3a class=U style="font-size:140px;line-height:1.02">¿Cuáles<br><span class=grad>eran?</span></div>
+<div id=s3b style="font-weight:800;font-size:56px;margin-top:60px">Comentá cuántos recordaste</div>
+<svg id=arrow style="margin-top:30px" width=90 height=90 viewBox="0 0 24 24" fill=none stroke="#FFD60A" stroke-width=3 stroke-linecap=round stroke-linejoin=round><path d="M12 4v16M5 13l7 7 7-7"/></svg></div></div>
+<div class=sc id=s4><div class=top><div class=U style="font-size:72px">¿Los recordaste <span class=grad>todos?</span></div></div>
+<div class=phone id=ph4><img id=g4 src="rec/0000.jpg"></div></div>
+<div class=sc id=s5>
+<img id=s5logo src=seenit-logo.webp style="position:absolute;left:540px;top:620px;width:720px;margin-left:-360px;margin-top:-290px;filter:drop-shadow(0 20px 0 #0C0070)">
+<div id=s5t style="position:absolute;left:0;right:0;top:1000px;text-align:center">
+<div class=U style="font-size:110px;line-height:1.05">Jugalo <span class=grad>gratis.</span></div>
+<div style="font-weight:800;font-size:50px;margin-top:30px;color:#E4E1FF">Contra bots o con amigos</div>
+<div style="margin-top:60px"><span class=pill style="font-weight:800;font-size:44px;padding:24px 48px">Link en la bio</span></div></div>
+<div id=s5f style="position:absolute;left:0;right:0;bottom:150px;display:flex;align-items:center;justify-content:center;gap:20px"><img src=logo.png style="width:96px"><div style="font-family:U;font-weight:700;font-size:34px;letter-spacing:.06em">CRAVE GAMES</div></div></div>
+<svg class=star id=st1 style="position:absolute;left:110px;top:420px" width=64 height=64 viewBox="0 0 24 24" fill="#FFD60A"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+<svg class=star id=st2 style="position:absolute;left:930px;top:1500px" width=48 height=48 viewBox="0 0 24 24" fill="#fff"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+</div>
+<script>
+const M={"ph": [[29, 0.0], [30, 0.18100000000000005], [31, 0.3330000000000002], [32, 0.488], [33, 0.613], [34, 0.7530000000000001], [35, 0.8940000000000001], [36, 1.028], [37, 1.1], [38, 1.225], [39, 1.3859999999999997], [40, 1.533], [41, 1.6999999999999997], [42, 1.8779999999999997], [43, 2.014], [44, 2.204], [45, 2.3649999999999998], [46, 2.557], [47, 2.6359999999999997], [48, 2.7630000000000003], [49, 2.89], [50, 3.022], [51, 3.1860000000000004], [52, 3.3800000000000003], [53, 3.536], [54, 3.6069999999999998], [55, 3.781], [56, 3.9120000000000004], [57, 4.0649999999999995], [58, 4.191000000000001], [59, 4.308], [60, 4.4190000000000005], [61, 4.561], [62, 4.677], [63, 4.824999999999999], [64, 4.941000000000001], [65, 5.053000000000001]], "rest": [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169]};
+const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const S=[['s1',0,2.4],['s2',2.4,7.5],['s3',7.5,9.6],['s4',9.6,15.4],['s5',15.4,19.5]];
+const f=n=>'rec/'+String(n).padStart(4,'0')+'.jpg';
+window.render=t=>{
+ $('ring').style.transform=`rotate(${t*6}deg)`;$('dots').style.backgroundPosition=`${t*8}px ${t*4}px`;
+ ['st1','st2'].forEach((s,i)=>$(s).style.transform=`scale(${.8+.3*Math.sin(t*3+i*2)}) rotate(${t*25*(i?-1:1)}deg)`);
+ for(const [id,a,b] of S){if(t<a||t>b){$(id).style.opacity=0;continue}const fi=eo((t-a)/.25),fo=id=='s5'?1:1-cl((t-(b-.2))/.2);$(id).style.opacity=Math.min(fi,fo);const k=t-a;
+  if(id=='s1'){$('s1p').style.transform=`scale(${back(k/.5)})`;$('s1a').style.transform=`translateY(${(1-eo((k-.15)/.5))*60}px)`;$('s1a').style.opacity=eo((k-.15)/.5);$('s1b').style.opacity=eo((k-.6)/.5)}
+  if(id=='s2'){$('ph2').style.transform=`translateY(${(1-eo(k/.45))*900}px)`;let fr=M.ph[0][0];for(const [n,tt] of M.ph) if(tt<=k-.3) fr=n;$('g2').src=f(fr);
+   const c=Math.max(1,5-Math.floor(Math.max(0,k-.3)));$('cd').textContent=c;const fr2=(k-.3)%1;$('cd').style.transform=`scale(${1+.25*Math.max(0,1-fr2*4)})`;$('cd').style.opacity=k>.3?1:0}
+  if(id=='s3'){$('s3a').style.transform=`scale(${back(k/.5)})`;$('s3b').style.opacity=eo((k-.3)/.4);$('arrow').style.transform=`translateY(${Math.sin(k*8)*12}px)`}
+  if(id=='s4'){$('ph4').style.transform=`translateY(${(1-eo(k/.4))*900}px)`;const R=M.rest;const span=b-a-.9;const i=Math.min(R.length-1,Math.floor(cl((k-.3)/span)*R.length));$('g4').src=f(R[Math.max(0,i)])}
+  if(id=='s5'){$('s5logo').style.transform=`scale(${back(k/.6)}) rotate(${Math.sin(t*2)*2}deg)`;$('s5t').style.opacity=eo((k-.3)/.5);$('s5t').style.transform=`translateY(${(1-eo((k-.3)/.5))*50}px)`;$('s5f').style.opacity=eo((k-.8)/.5)}
+ }
+};
+</script></body></html>

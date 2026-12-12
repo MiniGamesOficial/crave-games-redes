@@ -1,0 +1,12 @@
+@font-face{font-family:U;font-weight:700;src:url(unbounded-latin-700-normal.woff2)}
+@font-face{font-family:U;font-weight:800;src:url(unbounded-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(manrope-latin-800-normal.woff2)}
+*{box-sizing:border-box}body{margin:0}
+.c{width:1080px;height:1350px;position:relative;overflow:hidden;background:#1800AD;color:#fff;font-family:M}
+.l{position:absolute;inset:0}
+.glow{background:radial-gradient(circle at 92% 8%,rgba(0,200,255,.38),transparent 36%),radial-gradient(circle at 4% 96%,rgba(138,43,255,.55),transparent 44%),radial-gradient(circle at 50% 50%,rgba(30,91,255,.4),transparent 38%)}
+.dots{background-image:radial-gradient(rgba(255,255,255,.15) 2px,transparent 2.6px);background-size:40px 40px}
+.grain{background:url(grain.png);background-size:220px}
+.U{font-family:U;font-weight:800}
+.grad{background:linear-gradient(90deg,#FFD60A,#FF7A00);-webkit-background-clip:text;color:transparent}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:12px;padding:14px 30px;background:#fff;color:#1800AD;border-radius:999px;box-shadow:0 6px 0 #0C0070;font-family:U;font-weight:700;font-size:26px;letter-spacing:.04em}
